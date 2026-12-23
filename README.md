@@ -1,5 +1,5 @@
 # 💫 About Me:
-Student | Aspiring Developer<br>💻 Passionate about coding, AI, and mobile app development.<br>📚 Currently learning Android Studio, python, Java, and AI .
+Aspiring Developer<br>💻 Passionate about coding, AI, and mobile app development.<br>📚 Android Studio, python, Java, and AI .
 
 
 # 💻 Tech Stack:
